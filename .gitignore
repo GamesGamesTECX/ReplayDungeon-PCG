@@ -1,0 +1,20 @@
+.godot/
+*.keystore
+*.jks
+*.apk
+*.aab
+*.exe
+*.pck
+*.x86_64
+registros_do_evento/
+ReplayDungeon/android/
+ReplayDungeon/testes/
+
+Godot PCG Tests/saida/*
+!Godot PCG Tests/saida/.gitkeep
+Godot PCG Tests/dados/*
+!Godot PCG Tests/dados/.gitkeep
+
+.venv/
+__pycache__/
+*.pyc
